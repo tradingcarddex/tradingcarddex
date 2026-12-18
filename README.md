@@ -32,6 +32,9 @@ Browse 265,000+ cards with interactive 3D card viewing, set checklists, filters,
 
 - 🌐 [Trading Card Dex](https://tradingcarddex.com)
 - 📈 [Cardlytics (TCG Prices & History)](https://cardlytics.app)
+- 📊 [Live TCG Market Dashboard (Notion)](https://tradingcarddex.notion.site/Live-Trading-Card-Market-Dashboard-43aca9362910806ea169f8fbe1ac4956)
+- 🤗 [Hugging Face Datasets (17 Games)](https://huggingface.co/tradingcarddex)
+- 📉 [Kaggle Datasets](https://www.kaggle.com/tradingcarddex)
 - 📌 [Pinterest](https://www.pinterest.com/tradingcarddex/)
 - 𝕏 [Twitter / X](https://x.com/tradingcard_dex)
 - 📘 [Facebook](https://www.facebook.com/tradingcarddex)
