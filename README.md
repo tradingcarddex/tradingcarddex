@@ -1,16 +1,19 @@
-## Hi there 👋
+# Trading Card Dex — Open TCG Card Checklists
 
-<!--
-**tradingcarddex/tradingcarddex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Free, clean, auto-updated CSV checklists and card datasets for trading card games, maintained by **[Trading Card Dex](https://tradingcarddex.com)**.
 
-Here are some ideas to get you started:
+- **Main Card Database (17 TCGs, 265,000+ cards):** [tradingcarddex.com](https://tradingcarddex.com)
+- **Pokemon Card Database:** [pokemon.tradingcarddex.com](https://pokemon.tradingcarddex.com)
+- **Magic: The Gathering Card Database:** [magic.tradingcarddex.com](https://magic.tradingcarddex.com)
+- **One Piece Card Database:** [onepiece.tradingcarddex.com](https://onepiece.tradingcarddex.com)
+- **Disney Lorcana Card Database:** [lorcana.tradingcarddex.com](https://lorcana.tradingcarddex.com)
+- **Yu-Gi-Oh! Card Database:** [yugioh.tradingcarddex.com](https://yugioh.tradingcarddex.com)
+- **Weiss Schwarz Card Database:** [weissschwarz.tradingcarddex.com](https://weissschwarz.tradingcarddex.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open CSV Repositories
+
+| Game | Repository | Format | License |
+|---|---|---|---|
+| Pokemon TCG | **[Pokemon-Card-CSV](https://github.com/tradingcarddex/Pokemon-Card-CSV)** | `Name, Number, Rarity, URL` (176+ sets) | CC BY 4.0 |
+
+*All datasets are free to use in Google Sheets (`=IMPORTDATA(...)`), Excel, Python, and community tools with attribution to [Trading Card Dex](https://tradingcarddex.com).*
