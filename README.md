@@ -9,17 +9,17 @@ Browse 265,000+ cards with interactive 3D card viewing, set checklists, filters,
 | Game Database | CSV Repository | Contents | License |
 |---|---|---|---|
 | [Pokemon](https://pokemon.tradingcarddex.com) | **[Pokemon-Card-CSV](https://github.com/tradingcarddex/Pokemon-Card-CSV)** | `Name, Number, Rarity, URL` (176 sets, 20,746 cards) | CC BY 4.0 |
-| [Magic: The Gathering](https://magic.tradingcarddex.com) | **[Magic-Card-CSV](https://github.com/tradingcarddex/Magic-Card-CSV)** | `Name, Number, Rarity, URL` (976 sets, 111,323 cards) | CC BY 4.0 |
+| [Magic: The Gathering](https://magic.tradingcarddex.com) | **[Magic-Card-CSV](https://github.com/tradingcarddex/Magic-Card-CSV)** | `Name, Number, Rarity, URL` (978 sets, 111,351 cards) | CC BY 4.0 |
 | [One Piece](https://onepiece.tradingcarddex.com) | **[One-Piece-Card-CSV](https://github.com/tradingcarddex/One-Piece-Card-CSV)** | `Name, Number, Rarity, URL` (86 sets, 7,172 cards) | CC BY 4.0 |
 | [Disney Lorcana](https://lorcana.tradingcarddex.com) | **[Lorcana-Card-CSV](https://github.com/tradingcarddex/Lorcana-Card-CSV)** | `Name, Number, Rarity, URL` (19 sets, 3,182 cards) | CC BY 4.0 |
 | [Yu-Gi-Oh!](https://yugioh.tradingcarddex.com) | **[YuGiOh-Card-CSV](https://github.com/tradingcarddex/YuGiOh-Card-CSV)** | `Name, Number, Rarity, URL` (1,009 sets, 19,046 cards) | CC BY 4.0 |
-| [Weiss Schwarz](https://weissschwarz.tradingcarddex.com) | **[Weiss-Schwarz-Card-CSV](https://github.com/tradingcarddex/Weiss-Schwarz-Card-CSV)** | `Name, Number, Rarity, URL` (173 sets, 31,592 cards) | CC BY 4.0 |
+| [Weiss Schwarz](https://weissschwarz.tradingcarddex.com) | **[Weiss-Schwarz-Card-CSV](https://github.com/tradingcarddex/Weiss-Schwarz-Card-CSV)** | `Name, Number, Rarity, URL` (174 sets, 31,907 cards) | CC BY 4.0 |
 | [Star Wars Unlimited](https://starwars.tradingcarddex.com) | **[Star-Wars-Unlimited-Card-CSV](https://github.com/tradingcarddex/Star-Wars-Unlimited-Card-CSV)** | `Name, Number, Rarity, URL` (28 sets, 11,020 cards) | CC BY 4.0 |
-| [Digimon](https://digimon.tradingcarddex.com) | **[Digimon-Card-CSV](https://github.com/tradingcarddex/Digimon-Card-CSV)** | `Name, Number, Rarity, URL` (102 sets, 9,278 cards) | CC BY 4.0 |
+| [Digimon](https://digimon.tradingcarddex.com) | **[Digimon-Card-CSV](https://github.com/tradingcarddex/Digimon-Card-CSV)** | `Name, Number, Rarity, URL` (103 sets, 9,415 cards) | CC BY 4.0 |
 | [Dragon Ball Super](https://dragonballsuper.tradingcarddex.com) | **[Dragon-Ball-Super-Card-CSV](https://github.com/tradingcarddex/Dragon-Ball-Super-Card-CSV)** | `Name, Number, Rarity, URL` (101 sets, 15,566 cards) | CC BY 4.0 |
 | [Dragon Ball Fusion World](https://fusionworld.tradingcarddex.com) | **[Fusion-World-Card-CSV](https://github.com/tradingcarddex/Fusion-World-Card-CSV)** | `Name, Number, Rarity, URL` (51 sets, 4,144 cards) | CC BY 4.0 |
 | [Gundam](https://gundam.tradingcarddex.com) | **[Gundam-Card-CSV](https://github.com/tradingcarddex/Gundam-Card-CSV)** | `Name, Number, Rarity, URL` (27 sets, 1,858 cards) | CC BY 4.0 |
-| [Final Fantasy](https://finalfantasy.tradingcarddex.com) | **[Final-Fantasy-Card-CSV](https://github.com/tradingcarddex/Final-Fantasy-Card-CSV)** | `Name, Number, Rarity, URL` (36 sets, 5,425 cards) | CC BY 4.0 |
+| [Final Fantasy](https://finalfantasy.tradingcarddex.com) | **[Final-Fantasy-Card-CSV](https://github.com/tradingcarddex/Final-Fantasy-Card-CSV)** | `Name, Number, Rarity, URL` (37 sets, 5,592 cards) | CC BY 4.0 |
 | [Flesh and Blood](https://fleshandblood.tradingcarddex.com) | **[Flesh-and-Blood-Card-CSV](https://github.com/tradingcarddex/Flesh-and-Blood-Card-CSV)** | `Name, Number, Rarity, URL` (403 sets, 16,646 cards) | CC BY 4.0 |
 | [Grand Archive](https://grandarchive.tradingcarddex.com) | **[Grand-Archive-Card-CSV](https://github.com/tradingcarddex/Grand-Archive-Card-CSV)** | `Name, Number, Rarity, URL` (65 sets, 7,917 cards) | CC BY 4.0 |
 | [Riftbound](https://riftbound.tradingcarddex.com) | **[Riftbound-Card-CSV](https://github.com/tradingcarddex/Riftbound-Card-CSV)** | `Name, Number, Rarity, URL` (7 sets, 1,595 cards) | CC BY 4.0 |
